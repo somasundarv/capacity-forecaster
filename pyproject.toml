@@ -1,0 +1,25 @@
+[project]
+name = "capacity-forecaster"
+version = "0.1.0"
+description = "Forecast when each service's metric will cross its capacity threshold, from a linear trend fit on historical data."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "pyyaml>=6.0",
+    "click>=8.1",
+    "rich>=13.0",
+]
+
+[project.scripts]
+capacity-forecaster = "capacity_forecaster.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0", "ruff>=0.4"]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,21 @@
+services:
+  - name: checkout-db-disk
+    owner: payments-team
+    criticality: tier1
+    metric_file: checkout-db-disk.csv
+    threshold: 90
+    unit: "%"
+
+  - name: recommendation-cache-memory
+    owner: ml-platform-team
+    criticality: tier2
+    metric_file: recommendation-cache-memory.csv
+    threshold: 90
+    unit: "%"
+
+  - name: user-profile-connections
+    owner: identity-team
+    criticality: tier1
+    metric_file: user-profile-connections.csv
+    threshold: 95
+    unit: "%"
