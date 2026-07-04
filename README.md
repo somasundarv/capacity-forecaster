@@ -1,5 +1,7 @@
 # capacity-forecaster
 
+![CI](https://github.com/somasundarv/capacity-forecaster/actions/workflows/ci.yml/badge.svg)
+
 Fits a linear trend to historical metric data (disk usage, memory, connection
 pool, anything monotonic-ish) and forecasts the date each service crosses
 its capacity threshold — so the provisioning ticket gets filed before the
