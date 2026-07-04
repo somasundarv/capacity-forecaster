@@ -15,7 +15,7 @@ dependencies = [
 capacity-forecaster = "capacity_forecaster.cli:main"
 
 [project.optional-dependencies]
-dev = ["pytest>=7.0", "ruff>=0.4"]
+dev = ["pytest>=9.1.1", "ruff>=0.4"]
 
 [build-system]
 requires = ["setuptools>=61.0"]
