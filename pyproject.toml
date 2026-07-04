@@ -18,7 +18,7 @@ capacity-forecaster = "capacity_forecaster.cli:main"
 dev = ["pytest>=7.0", "ruff>=0.4"]
 
 [build-system]
-requires = ["setuptools>=61.0"]
+requires = ["setuptools>=82.0.1"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools.packages.find]
